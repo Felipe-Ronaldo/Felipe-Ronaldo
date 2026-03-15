@@ -12,9 +12,6 @@
 
 <p align="left">Curando Ensino Médio Técnico Integrado para internet</p>
 
-###
-
-<h2 align="left">Aprendendo</h2>
 
 ###
 
